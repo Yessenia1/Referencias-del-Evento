@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/authview.tsx","./src/components/medialightbox.tsx","./src/components/referencecard.tsx","./src/components/referenceformmodal.tsx","./src/lib/storage.ts","./src/lib/supabase.ts","./src/lib/utils.ts"],"version":"5.9.3"}
